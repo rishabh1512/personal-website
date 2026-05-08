@@ -1,0 +1,26 @@
+# Rishabh Kumar - Personal Website
+
+> A full stack developer who loves building things that matter.
+
+## About
+
+From enterprise Liferay portals to modern React and Next.js apps, I work across the stack to turn ideas into production-ready software. I care about clean architecture, reliable systems, and writing code that's easy to maintain. I've shipped projects end-to-end using Next.js, Node.js, Postgres, and Docker, and I enjoy owning the full lifecycle from design to deployment.
+
+## Experience
+
+- Mannai Infotech | Lead Consultant | March 2023 - Present | Doha, Qatar
+- Liferay | Senior Consultant | Dec 2021 - Mar 2023 | Bangalore, India
+
+## Tech Stack
+
+React, Next.js, TypeScript, Node.js, PostgreSQL, Redis, Docker, AWS
+
+## Links
+
+- LinkedIn: https://linkedin.com/in/rishabhkumar
+- Twitter: https://twitter.com/rishabhkumar
+- Instagram: https://instagram.com/rishabhkumar
+
+## Optional
+
+- index.md: /index.md
